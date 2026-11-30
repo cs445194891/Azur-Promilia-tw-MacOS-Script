@@ -10,8 +10,8 @@
 | 客户端版本 | 港台服 iOS 客户端 `1.0.0.22` |
 | App 短版本 | `1.0.0` |
 | App build | `24` |
-| 运行时资源版本 | `3283920` |
-| 当前发布版本 | `v1.0.0.22-r3283920-mac-playcover` |
+| 运行时资源版本 | `3293977` |
+| 当前发布版本 | `v1.0.0.22-r3293977-mac-playcover` |
 
 本包只面向上述版本组合。不同客户端版本、不同资源版本或目录结构不一致时，请勿混用。
 
@@ -20,7 +20,7 @@
 Release 资产为一个 ZIP 文件：
 
 ```text
-azur-deblur-resources-3283920-macos.zip
+azur-deblur-resources-3293977-macos.zip
 ```
 
 解压后的目录结构：
@@ -42,7 +42,7 @@ files_app/
 | `files/` | 5 | 对应热更资源中的同名文件 |
 | `files_app/` | 1 | 对应 App 内置资源中的同名文件 |
 
-注：`w38qc4177fnt2ip6yhla.r` 在资源版本 `3283920` 的游戏目录中已不存在，替换时可跳过；保留在包内仅为兼容旧版本，不影响其余文件生效。
+注：`w38qc4177fnt2ip6yhla.r` 在资源版本 `3293977` 的游戏目录中已不存在，替换时可跳过；保留在包内仅为兼容旧版本，不影响其余文件生效。
 
 本包不修改清单文件，不新增启动项，不包含自动安装或自动还原逻辑。
 
@@ -53,7 +53,7 @@ files_app/
 - 大世界场景
 - 拍照界面
 - 家园宿舍
-- 资源版本更新至 `3283920` 后再次确认仍有效
+- 资源版本更新至 `3293977` 后再次确认仍有效
 
 如只关注上述已验证场景，可按本说明替换；如需覆盖更多场景，需要按实际资源版本重新核对文件名与内容。
 
@@ -103,3 +103,113 @@ App 内置资源目录：/Users/<用户名>/Library/Containers/io.playcover.Play
 ## 许可
 
 仓库保留原有 `LICENSE` 文件。本页说明为重新编写的使用文档。
+
+---
+
+# English
+
+# macOS / PlayCover Resource Pack
+
+This is a resource replacement pack for the iOS client running under PlayCover on macOS. It contains only same-named resource files with adjusted parameters. It includes no installers, restore scripts, configuration manifests, or any auto-executing program. Users must back up the original files themselves and replace them manually by following the relative paths below.
+
+## Compatibility
+
+| Item | Value |
+| --- | --- |
+| Environment | macOS + PlayCover |
+| Client version | TW/HK iOS client `1.0.0.22` |
+| App short version | `1.0.0` |
+| App build | `24` |
+| Runtime resource version | `3293977` |
+| Current release | `v1.0.0.22-r3293977-mac-playcover` |
+
+This pack is intended only for the version combination above. Do not mix it with a different client version, a different resource version, or a different directory layout.
+
+## Package contents
+
+The release asset is a single ZIP file:
+
+```text
+azur-deblur-resources-3293977-macos.zip
+```
+
+Directory layout after extraction:
+
+```text
+files/
+  6frmlrjlbxj1gbyhxxjtiw.r
+  hkw10izxq0yqwlqhdzw33a.r
+  mcdq0wzgp9sh0twbc1xvng.r
+  pyvozlswuotbdiwo9bfeq.r
+  w38qc4177fnt2ip6yhla.r
+
+files_app/
+  3b6opoyvknko0lgjflltaq.r
+```
+
+| Directory | Files | Purpose |
+| --- | ---: | --- |
+| `files/` | 5 | Same-named files in the hot-update resource package |
+| `files_app/` | 1 | Same-named file in the App built-in resource package |
+
+Note: `w38qc4177fnt2ip6yhla.r` is no longer present in the game directory at resource version `3293977`; you may skip it. It is kept in the pack only for compatibility with older versions and does not affect the other files.
+
+This pack does not modify manifest files, add startup items, or contain any automatic install or restore logic.
+
+## Verified scope
+
+Scenes verified to work:
+
+- Open world
+- Photo mode
+- Home / dormitory
+- Reconfirmed still effective after the resource version was updated to `3293977`
+
+If you only care about the scenes above, you can replace the files as described. For broader coverage, re-check file names and contents against the actual resource version.
+
+## Path notes
+
+`/Users/<Username>/` below means the home directory of the current macOS login user; `<Username>` is a placeholder and must be replaced with your own actual user name. No specific account name or machine name is recorded in this document.
+
+The two target directories are:
+
+```text
+Hot-update resources: /Users/<Username>/Library/Containers/com.jimi.azurpromilia/Data/Documents/.res/default_package/BundleFiles/
+App built-in resources: /Users/<Username>/Library/Containers/io.playcover.PlayCover/Applications/com.jimi.azurpromilia.app/Data/Raw/.res/default_package/
+```
+
+## Usage
+
+1. Fully quit the client.
+2. Download and extract the ZIP from the Release.
+3. Back up the same-named files you are about to replace.
+4. Copy the 5 files in `files/` to the "Hot-update resources" directory above, overwriting the same-named files.
+5. Copy the 1 file in `files_app/` to the "App built-in resources" directory above, overwriting the same-named file.
+6. Confirm that same-named files exist at the target locations, then start the client.
+
+If a target directory does not contain a file with the exact same name, or the directory layout does not match the paths above, stop the operation.
+
+## Restoring
+
+Restore the backup you made in step 3 to its original path, overwriting the same-named file, then restart the client.
+
+## Integrity check
+
+SHA-256 of the current Release asset:
+
+```text
+1faa401484616377793a1a5874ecabe711a28c3fa5658dc2c0d7510948055c38
+```
+
+It is recommended to verify the ZIP integrity before backing up and replacing files.
+
+## Notes
+
+- Future resource updates may alter file names, hashes, or directory layout; this pack is not intended for newer resource versions.
+- If the client re-downloads resources, the replaced files may be overwritten. In that case, restore your backup first, then re-check against the new version.
+- The user directory in the paths above uses the `<Username>` placeholder; no specific account name or machine name is included, and no auto-executing script is provided.
+- Users should verify file purposes, backup status, and operation results on their own.
+
+## License
+
+The original `LICENSE` file is retained in this repository. This page is a newly written usage document.
