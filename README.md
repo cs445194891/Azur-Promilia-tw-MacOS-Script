@@ -1,5 +1,20 @@
 # macOS / PlayCover 资源适配包
 
+<!-- PUBLIC-SCOPE:START -->
+## Public compatibility scope
+
+This block is mirrored to the public compatibility section. Keep it factual and free of implementation details.
+
+- Platform: macOS on Apple Silicon (M-series) Macs, running the iOS client through a compatibility layer such as PlayCover.
+- Client: TW/HK iOS client version 1.0.0.22; app short version 1.0.0, build 24; runtime resource version 3293977.
+- Current release: v1.0.0.22-r3293977-mac-playcover.
+- Verified: the open world, the photo mode, and the home / dormitory scenes; reconfirmed after the resource version was updated to 3293977.
+- Not verified or not covered: other scenes, other regions, other client versions or resource versions.
+- Version dependency: the fix is tied to a specific client and resource version. Game updates, hotfixes or asset changes invalidate it and it must be rebuilt for the new version.
+- Scope of change: local visual presentation only. No game files, no artwork, no cheats, no competitive advantage. Single-player use only, and only where permitted by the game's terms of service.
+<!-- PUBLIC-SCOPE:END -->
+
+
 ![游戏内效果预览](assets/preview.jpg)
 
 这是一个用于 macOS 环境下 PlayCover 运行版本的资源替换包。内容仅包含经过参数调整的同名资源文件，不包含安装脚本、还原脚本、配置清单或任何自动执行程序。使用者需要自行备份，并按相对目录手动替换。
