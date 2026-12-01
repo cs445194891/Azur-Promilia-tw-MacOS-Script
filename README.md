@@ -1,5 +1,7 @@
 # macOS / PlayCover 资源适配包
 
+![游戏内效果预览](assets/preview.jpg)
+
 这是一个用于 macOS 环境下 PlayCover 运行版本的资源替换包。内容仅包含经过参数调整的同名资源文件，不包含安装脚本、还原脚本、配置清单或任何自动执行程序。使用者需要自行备份，并按相对目录手动替换。
 
 ## 适用版本
@@ -109,6 +111,8 @@ App 内置资源目录：/Users/<用户名>/Library/Containers/io.playcover.Play
 # English
 
 # macOS / PlayCover Resource Pack
+
+![In-game preview](assets/preview.jpg)
 
 This is a resource replacement pack for the iOS client running under PlayCover on macOS. It contains only same-named resource files with adjusted parameters. It includes no installers, restore scripts, configuration manifests, or any auto-executing program. Users must back up the original files themselves and replace them manually by following the relative paths below.
 
