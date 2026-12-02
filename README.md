@@ -1,11 +1,11 @@
 # macOS / PlayCover 资源适配包
 
 <!-- PUBLIC-SCOPE:START -->
-
-- Official site: [NoFade](https://nocharacterfade.top/azur-promilia-character-fade-mac/) — full compatibility scope and the free fix are on the official site.
 ## Public compatibility scope
 
 This block is mirrored to the public compatibility section. Keep it factual and free of implementation details.
+
+- Official site: [NoFade](https://nocharacterfade.top/azur-promilia-character-fade-mac/) — full compatibility scope and the free fix are on the official site.
 
 - Platform: macOS on Apple Silicon (M-series) Macs, running the iOS client through a compatibility layer such as PlayCover.
 - Client: TW/HK iOS client version 1.0.0.22; app short version 1.0.0, build 24; runtime resource version 3293977.
