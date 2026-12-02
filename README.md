@@ -1,7 +1,8 @@
 # macOS / PlayCover 资源适配包
 
 <!-- PUBLIC-SCOPE:START -->
-## Public compatibility scope
+
+- Official site: [NoFade — https://nocharacterfade.top/azur-promilia-character-fade-mac/](https://nocharacterfade.top/azur-promilia-character-fade-mac/).## Public compatibility scope
 
 This block is mirrored to the public compatibility section. Keep it factual and free of implementation details.
 
