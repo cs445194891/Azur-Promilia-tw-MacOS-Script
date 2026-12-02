@@ -2,7 +2,8 @@
 
 <!-- PUBLIC-SCOPE:START -->
 
-- Official site: [NoFade — https://nocharacterfade.top/azur-promilia-character-fade-mac/](https://nocharacterfade.top/azur-promilia-character-fade-mac/).## Public compatibility scope
+- Official site: [NoFade](https://nocharacterfade.top/azur-promilia-character-fade-mac/) — full compatibility scope and the free fix are on the official site.
+## Public compatibility scope
 
 This block is mirrored to the public compatibility section. Keep it factual and free of implementation details.
 
