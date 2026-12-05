@@ -9,7 +9,7 @@ This block is mirrored to the public compatibility section. Keep it factual and 
 
 - Platform: macOS on Apple Silicon (M-series) Macs, running the iOS client through a compatibility layer such as PlayCover.
 - Client: TW/HK iOS client version 1.0.0.22; app short version 1.0.0, build 24; runtime resource version 3332301.
-- Current release: v1.0.0.22-r3332301-mac-playcover.
+- Current release: v1.0.0.22-3332301-r1-mac-playcover.
 - Verified: the open world, the photo mode, and the home / dormitory scenes; reconfirmed after the resource version was updated to 3332301.
 - Not verified or not covered: other scenes, other regions, other client versions or resource versions.
 - Version dependency: the fix is tied to a specific client and resource version. Game updates, hotfixes or asset changes invalidate it and it must be rebuilt for the new version.
@@ -30,7 +30,7 @@ This block is mirrored to the public compatibility section. Keep it factual and 
 | App 短版本 | `1.0.0` |
 | App build | `24` |
 | 运行时资源版本 | `3332301` |
-| 当前发布版本 | `v1.0.0.22-r3332301-mac-playcover` |
+| 当前发布版本 | `v1.0.0.22-3332301-r1-mac-playcover` |
 
 本包只面向上述版本组合。不同客户端版本、不同资源版本或目录结构不一致时，请勿混用。
 
@@ -139,7 +139,7 @@ This is a resource replacement pack for the iOS client running under PlayCover o
 | App short version | `1.0.0` |
 | App build | `24` |
 | Runtime resource version | `3332301` |
-| Current release | `v1.0.0.22-r3332301-mac-playcover` |
+| Current release | `v1.0.0.22-3332301-r1-mac-playcover` |
 
 This pack is intended only for the version combination above. Do not mix it with a different client version, a different resource version, or a different directory layout.
 
