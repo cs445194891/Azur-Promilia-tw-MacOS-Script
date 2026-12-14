@@ -10,9 +10,9 @@ This block is mirrored to the public compatibility section. Keep it factual and 
 - Official site: [NoFade](https://nocharacterfade.top/azur-promilia-character-fade-mac/) — full compatibility scope and the free fix are on the official site.
 
 - Platform: macOS on Apple Silicon (M-series) Macs, running the iOS client through a compatibility layer such as PlayCover.
-- Client: TW/HK iOS client version 1.0.0.22; app short version 1.0.0, build 24; runtime resource version 3384961.
-- Current release: v1.0.0.22-3384961-r1-mac-playcover.
-- Verified: the open world, the photo mode, and the home / dormitory scenes; reconfirmed after the resource version was updated to 3384961.
+- Client: TW/HK iOS client version 1.0.0.22; app short version 1.0.0, build 24; runtime resource version 3421782.
+- Current release: v1.0.0.22-3421782-r1-mac-playcover.
+- Verified: the open world, the photo mode, and the home / dormitory scenes; reconfirmed after the resource version was updated to 3421782.
 - Not verified or not covered: other scenes, other regions, other client versions or resource versions.
 - Version dependency: the fix is tied to a specific client and resource version. Game updates, hotfixes or asset changes invalidate it and it must be rebuilt for the new version.
 - Scope of change: local visual presentation only. No game files, no artwork, no cheats, no competitive advantage. Single-player use only, and only where permitted by the game's terms of service.
@@ -31,8 +31,8 @@ This is a resource replacement pack for the iOS client running under PlayCover o
 | Client version | TW/HK iOS client `1.0.0.22` |
 | App short version | `1.0.0` |
 | App build | `24` |
-| Runtime resource version | `3384961` |
-| Current release | `v1.0.0.22-3384961-r1-mac-playcover` |
+| Runtime resource version | `3421782` |
+| Current release | `v1.0.0.22-3421782-r1-mac-playcover` |
 
 This pack is intended only for the version combination above. Do not mix it with a different client version, a different resource version, or a different directory layout.
 
@@ -41,7 +41,7 @@ This pack is intended only for the version combination above. Do not mix it with
 The release asset is a single ZIP file:
 
 ```text
-azur-deblur-resources-3384961-macos.zip
+azur-deblur-resources-3421782-macos.zip
 ```
 
 Directory layout after extraction:
@@ -71,7 +71,7 @@ Scenes verified to work:
 - Open world
 - Photo mode
 - Home / dormitory
-- Reconfirmed still effective after the resource version was updated to `3384961`
+- Reconfirmed still effective after the resource version was updated to `3421782`
 
 If you only care about the scenes above, you can replace the files as described. For broader coverage, re-check file names and contents against the actual resource version.
 
